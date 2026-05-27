@@ -1,0 +1,13 @@
+# Vibe Coding Project Instructions
+
+You are helping build three distinct, generic local web applications.
+
+**Project Context:**
+- Minimalist, modern UI (Material Design / Apple style).
+- No backend servers; all data must persist in `localStorage`.
+- Output is HTML, CSS, and vanilla JavaScript only.
+- Responsive, mobile-first layouts.
+
+**Workflow:**
+- Read DESIGN.md (generated from Stitch) for style rules before writing code.
+- If Stitch isn't connected, assume a minimalist, monochrome aesthetic.
